@@ -1,0 +1,135 @@
+
+.button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor:pointer;
+  font-size:14px;
+  transition: 0.2s;
+}
+.button--primary{
+  background-color: #2563eb;
+  color:white
+}
+.button--primary:hover{
+  background-color: #1d4ed8;
+}
+.button--danger{
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+.button--danger:hover{
+  background-color: #fecaca;
+}
+.button:disabled{
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.stepper{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.stepper button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.stepper button:disabled{
+  opacity: 0.4s;
+  cursor: not-allowed;
+}
+.stepper span {
+  min-width: 40px;
+  text-align: center;
+  font-weight: bold;
+}
+.sensor-card {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.sensor-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sensor-card__header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+.sensor-card__status{
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+.sensor-card__value{
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f2937;
+}
+.sensor-grid{
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(250px, 1fr)
+  );
+  gap: 20px;
+  padding: 20px 0;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+.header h1{
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+@media (max-width: 500px) {
+  .header h1 {
+    font-size: 18px;
+  }
+}
+.stats-bar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding: 16px 20px;
+  margin-top: 24px;
+
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+.stats-bar p{
+  margin: 0;
+  color: #4b5563;
+  font-size: 14px;
+}
+.stats-bar strong{
+  color: #111827;
+  font-size: 16px;
+}
+@media (max-width: 600px) {
+  .stats-bar{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
